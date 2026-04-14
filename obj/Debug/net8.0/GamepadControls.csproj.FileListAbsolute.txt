@@ -1,0 +1,12 @@
+/home/tamsynn/Documents/vintagestory/GamepadControls/bin/Debug/net8.0/GamepadControls.deps.json
+/home/tamsynn/Documents/vintagestory/GamepadControls/bin/Debug/net8.0/GamepadControls.dll
+/home/tamsynn/Documents/vintagestory/GamepadControls/bin/Debug/net8.0/GamepadControls.pdb
+/home/tamsynn/Documents/vintagestory/GamepadControls/obj/Debug/net8.0/GamepadControls.csproj.AssemblyReference.cache
+/home/tamsynn/Documents/vintagestory/GamepadControls/obj/Debug/net8.0/GamepadControls.GeneratedMSBuildEditorConfig.editorconfig
+/home/tamsynn/Documents/vintagestory/GamepadControls/obj/Debug/net8.0/GamepadControls.AssemblyInfoInputs.cache
+/home/tamsynn/Documents/vintagestory/GamepadControls/obj/Debug/net8.0/GamepadControls.AssemblyInfo.cs
+/home/tamsynn/Documents/vintagestory/GamepadControls/obj/Debug/net8.0/GamepadControls.csproj.CoreCompileInputs.cache
+/home/tamsynn/Documents/vintagestory/GamepadControls/obj/Debug/net8.0/GamepadControls.dll
+/home/tamsynn/Documents/vintagestory/GamepadControls/obj/Debug/net8.0/refint/GamepadControls.dll
+/home/tamsynn/Documents/vintagestory/GamepadControls/obj/Debug/net8.0/GamepadControls.pdb
+/home/tamsynn/Documents/vintagestory/GamepadControls/obj/Debug/net8.0/ref/GamepadControls.dll

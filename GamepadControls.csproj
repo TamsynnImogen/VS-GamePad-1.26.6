@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>GamepadControls</AssemblyName>
+    <RootNamespace>GamepadControls</RootNamespace>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="VintagestoryAPI">
+      <HintPath>/home/tamsynn/.local/share/vintagestory/VintagestoryAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="OpenTK.Windowing.GraphicsLibraryFramework">
+      <HintPath>/home/tamsynn/.local/share/vintagestory/Lib/OpenTK.Windowing.GraphicsLibraryFramework.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="OpenTK.Windowing.Common">
+      <HintPath>/home/tamsynn/.local/share/vintagestory/Lib/OpenTK.Windowing.Common.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="OpenTK.Windowing.Desktop">
+      <HintPath>/home/tamsynn/.local/share/vintagestory/Lib/OpenTK.Windowing.Desktop.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="OpenTK.Mathematics">
+      <HintPath>/home/tamsynn/.local/share/vintagestory/Lib/OpenTK.Mathematics.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="CopyModInfo" AfterTargets="Build">
+    <Copy SourceFiles="modinfo.json" DestinationFolder="$(OutputPath)" />
+  </Target>
+
+  <Target Name="DeployMod" AfterTargets="Build">
+    <Exec Command="zip -j /home/tamsynn/.config/VintagestoryData/Mods/gamepadcontrols.zip $(OutputPath)$(AssemblyName).dll modinfo.json" />
+  </Target>
+</Project>

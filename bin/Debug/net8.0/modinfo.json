@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "gamepadcontrols",
+  "name": "Gamepad Controls",
+  "authors": [ "tamsynn" ],
+  "description": "Adds client-side gamepad controller detection and input support.",
+  "version": "1.21.6-0.1.0",
+  "side": "client",
+  "requiredOnClient": true,
+  "requiredOnServer": false
+}
